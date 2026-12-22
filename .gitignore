@@ -1,0 +1,27 @@
+# User projects and generated media
+work/
+outputs/
+.takes/
+ban-thu/
+*.wav
+*.mp3
+*.mp4
+*.srt
+*.zip
+*.onnx
+*.safetensors
+
+# Local dependencies and credentials
+.env
+.env.*
+*.pem
+*.key
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

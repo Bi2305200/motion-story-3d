@@ -1,0 +1,89 @@
+{
+  "title": "Từ một ly cà phê đến quỹ du lịch",
+  "voice": "Hải Đăng",
+  "scenes": [
+    {
+      "text": "Ví dụ, một ly cà phê mang đi có giá ba mươi nghìn đồng.",
+      "prop": "takeaway",
+      "label": "Mua tại quán",
+      "value": "30.000 đ",
+      "tag": "CÀ PHÊ",
+      "accent": "#ffae51",
+      "cue": 0.61,
+      "phrases": [
+        "Ví dụ,",
+        "một ly cà phê",
+        "mang đi có giá",
+        "ba mươi nghìn đồng."
+      ],
+      "metricStillOnly": true,
+      "display": [
+        "Ví dụ",
+        "Một ly cà phê",
+        "Mang đi có giá",
+        "30.000 đồng"
+      ]
+    },
+    {
+      "text": "Tự pha ở nhà, bạn chỉ tốn mười nghìn.",
+      "prop": "brew",
+      "label": "Tự pha ở nhà",
+      "value": "10.000 đ",
+      "tag": "TẠI NHÀ",
+      "accent": "#86e1cc",
+      "cue": 0.62,
+      "phrases": [
+        "Tự pha ở nhà,",
+        "bạn chỉ tốn",
+        "mười nghìn."
+      ],
+      "metricStillOnly": true,
+      "display": [
+        "Tự pha ở nhà",
+        "Bạn chỉ tốn",
+        "10.000 đồng"
+      ]
+    },
+    {
+      "text": "Hai mươi nghìn còn lại, bạn bỏ vào quỹ du lịch.",
+      "prop": "bank",
+      "label": "Mỗi ngày để dành",
+      "value": "+20.000 đ",
+      "tag": "DU LỊCH",
+      "accent": "#ffc456",
+      "cue": 0.28,
+      "phrases": [
+        "Hai mươi nghìn còn lại,",
+        "bạn bỏ vào",
+        "quỹ du lịch."
+      ],
+      "metricStillOnly": true,
+      "display": [
+        "20.000 đồng còn lại",
+        "Bạn bỏ vào",
+        "Quỹ du lịch"
+      ]
+    },
+    {
+      "text": "Sau ba mươi ngày, bạn đã dành được sáu trăm nghìn đồng.",
+      "prop": "trip",
+      "label": "Quỹ sau 30 ngày",
+      "value": "600.000 đ",
+      "tag": "30 NGÀY",
+      "accent": "#99ebce",
+      "cue": 0.61,
+      "phrases": [
+        "Sau ba mươi ngày,",
+        "bạn đã dành được",
+        "sáu trăm nghìn đồng."
+      ],
+      "metricStillOnly": true,
+      "display": [
+        "Sau 30 ngày",
+        "Bạn đã dành được",
+        "600.000 đồng"
+      ]
+    }
+  ],
+  "set": "cafe"
+}

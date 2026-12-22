@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion Story 3D"
+  short_description: "Từ kịch bản Việt đến phim 3D, minh họa, giọng đọc và phụ đề"
+  default_prompt: "Dùng $motion-story-3d dựng kịch bản thành phim, chọn cách kể theo nội dung, lồng tiếng Việt, soát chuyển động và phụ đề rồi xuất MP4."

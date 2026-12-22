@@ -1,0 +1,143 @@
+{
+  "title": "Trăng đi theo tàu",
+  "voice": "Ngọc Linh",
+  "music": "nocturne",
+  "edition": "midnight",
+  "scenes": [
+    {
+      "prop": "bridge",
+      "text": "Vì sao tàu chạy, mà trăng cứ đi theo ta?",
+      "phrases": [
+        "Vì sao tàu chạy,",
+        "mà trăng cứ",
+        "đi theo ta?"
+      ],
+      "pace": 0.983,
+      "post": 0.31,
+      "poster": 0.57,
+      "heading": "Vì sao trăng",
+      "subhead": "đi theo ta?"
+    },
+    {
+      "prop": "window",
+      "text": "Nhìn ra cửa sổ nhé. Hàng cây ven đường vụt qua trong chớp mắt.",
+      "phrases": [
+        "Nhìn ra cửa sổ nhé.",
+        "Hàng cây ven đường",
+        "vụt qua",
+        "trong chớp mắt."
+      ],
+      "pace": 0.978,
+      "post": 0.24,
+      "poster": 0.45
+    },
+    {
+      "prop": "ridge",
+      "text": "Còn dãy núi ở xa hơn, trông như đang trôi thật chậm.",
+      "phrases": [
+        "Còn dãy núi",
+        "ở xa hơn,",
+        "trông như đang",
+        "trôi thật chậm."
+      ],
+      "pace": 0.96,
+      "post": 0.28,
+      "poster": 0.74,
+      "cut": "cut"
+    },
+    {
+      "prop": "diagram",
+      "text": "Cùng một quãng đường, hướng nhìn tới cái cây thay đổi rất nhiều.",
+      "phrases": [
+        "Cùng một quãng đường,",
+        "hướng nhìn tới",
+        "cái cây",
+        "thay đổi rất nhiều."
+      ],
+      "pace": 0.965,
+      "post": 0.16,
+      "poster": 0.86,
+      "heading": "Cây ở gần"
+    },
+    {
+      "prop": "angles",
+      "text": "Nhưng hướng nhìn về phía núi chỉ lệch một chút.",
+      "phrases": [
+        "Nhưng hướng nhìn",
+        "về phía núi",
+        "chỉ lệch một chút."
+      ],
+      "pace": 0.96,
+      "post": 0.37,
+      "poster": 0.72,
+      "cut": "cut",
+      "heading": "Dãy núi ở xa"
+    },
+    {
+      "prop": "orbit",
+      "text": "Mặt Trăng cách Trái Đất trung bình ba trăm tám mươi tư nghìn bốn trăm ki lô mét.",
+      "phrases": [
+        "Mặt Trăng cách",
+        "Trái Đất trung bình",
+        "ba trăm tám mươi tư nghìn bốn trăm ki lô mét."
+      ],
+      "pace": 0.94,
+      "post": 0.285,
+      "poster": 0.74,
+      "distance": "384.400 km",
+      "heading": "Khoảng cách trung bình",
+      "display": [
+        "Mặt Trăng cách",
+        "Trái Đất trung bình",
+        "384.400 km."
+      ],
+      "sfx": [
+        {
+          "type": "bell",
+          "at": 1.98,
+          "gain": 0.45,
+          "pan": -0.3
+        }
+      ]
+    },
+    {
+      "prop": "return",
+      "text": "Tàu đi thêm cả cây số, hướng nhìn lên trăng vẫn gần như chẳng đổi.",
+      "phrases": [
+        "Tàu đi thêm",
+        "cả cây số,",
+        "hướng nhìn lên trăng",
+        "vẫn gần như",
+        "chẳng đổi."
+      ],
+      "pace": 0.966,
+      "post": 0.33,
+      "poster": 0.49,
+      "heading": "Hiệu ứng thị sai",
+      "label": ""
+    },
+    {
+      "prop": "end",
+      "text": "Thảo nào, trăng như người bạn đi cùng ta suốt cả chuyến tàu.",
+      "phrases": [
+        "Thảo nào,",
+        "trăng như người bạn",
+        "đi cùng ta",
+        "suốt cả chuyến tàu."
+      ],
+      "pace": 0.94,
+      "post": 0.92,
+      "poster": 0.58,
+      "cut": "dissolve",
+      "sfx": [
+        {
+          "type": "bell",
+          "at": 3.01,
+          "gain": 0.48,
+          "pan": 0.35
+        }
+      ]
+    }
+  ],
+  "variation": 2
+}

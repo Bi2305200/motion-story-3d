@@ -1,0 +1,6 @@
+vieneu==3.9.0
+tokenizers==0.22.2
+playwright==1.56.0
+PyYAML==6.0.3
+soundfile==0.13.1
+scipy>=1.11

@@ -1,0 +1,129 @@
+{
+  "title": "Giá không đổi?",
+  "set": "cafe",
+  "voice": "Hải Đăng",
+  "scenes": [
+    {
+      "text": "Hộp bánh vẫn ba mươi sáu nghìn. Sao lại bảo tăng giá?",
+      "phrases": [
+        "Hộp bánh vẫn",
+        "ba mươi sáu nghìn.",
+        "Sao lại bảo tăng giá?"
+      ],
+      "prop": "biscuit",
+      "value": "",
+      "label": "",
+      "accent": "#ffce68",
+      "cue": 0.54,
+      "poster": 0.72,
+      "display": [
+        "Hộp bánh vẫn",
+        "36.000 đồng",
+        "Sao lại bảo tăng giá?"
+      ]
+    },
+    {
+      "text": "Hộp cũ có mười chiếc bánh. Tính ra mỗi chiếc giá ba nghìn sáu trăm đồng.",
+      "phrases": [
+        "Hộp cũ có",
+        "mười chiếc bánh.",
+        "Tính ra mỗi chiếc",
+        "giá ba nghìn sáu trăm đồng."
+      ],
+      "prop": "biscuit",
+      "value": "",
+      "label": "",
+      "accent": "#92ecd0",
+      "cue": 0.43,
+      "poster": 0.32,
+      "display": [
+        "Hộp cũ có",
+        "mười chiếc bánh.",
+        "Tính ra mỗi chiếc",
+        "giá 3.600 đồng"
+      ]
+    },
+    {
+      "text": "Hộp mới vẫn giá ấy, bánh vẫn to như cũ, nhưng chỉ còn tám chiếc.",
+      "phrases": [
+        "Hộp mới vẫn giá ấy,",
+        "bánh vẫn to như cũ,",
+        "nhưng chỉ còn",
+        "tám chiếc."
+      ],
+      "prop": "biscuit",
+      "value": "",
+      "label": "",
+      "accent": "#ffcd68",
+      "cue": 0.66,
+      "poster": 0.81,
+      "display": [
+        "Hộp mới vẫn giá ấy",
+        "Bánh vẫn to như cũ",
+        "Nhưng chỉ còn",
+        "8 chiếc!"
+      ]
+    },
+    {
+      "text": "Lấy ba mươi sáu nghìn chia cho tám, mỗi chiếc giờ giá bốn nghìn năm trăm đồng.",
+      "phrases": [
+        "Lấy ba mươi sáu nghìn",
+        "chia cho tám,",
+        "mỗi chiếc giờ giá",
+        "bốn nghìn năm trăm đồng."
+      ],
+      "prop": "biscuit",
+      "value": "",
+      "label": "",
+      "accent": "#ffcc73",
+      "cue": 0.57,
+      "poster": 0.84,
+      "display": [
+        "Lấy 36.000",
+        "Chia cho 8",
+        "Mỗi chiếc giờ giá",
+        "4.500 đồng"
+      ]
+    },
+    {
+      "text": "Chỉ bớt hai chiếc, mà giá mỗi chiếc lại tăng tới hai mươi lăm phần trăm.",
+      "phrases": [
+        "Chỉ bớt hai chiếc,",
+        "mà giá mỗi chiếc",
+        "lại tăng tới",
+        "hai mươi lăm phần trăm."
+      ],
+      "prop": "biscuit",
+      "value": "",
+      "label": "",
+      "accent": "#ffce69",
+      "cue": 0.56,
+      "poster": 0.69,
+      "display": [
+        "Chỉ bớt 2 chiếc",
+        "Mà giá mỗi chiếc",
+        "Lại tăng tới",
+        "25%"
+      ]
+    },
+    {
+      "text": "Lần sau mua bánh, thử so giá từng chiếc nhé!",
+      "phrases": [
+        "Lần sau mua bánh,",
+        "thử so giá",
+        "từng chiếc nhé!"
+      ],
+      "prop": "biscuit",
+      "value": "",
+      "label": "",
+      "accent": "#92ebd3",
+      "cue": 0.38,
+      "poster": 0.64,
+      "display": [
+        "Lần sau mua bánh",
+        "Thử so giá",
+        "từng chiếc nhé!"
+      ]
+    }
+  ]
+}
