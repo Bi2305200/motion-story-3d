@@ -1,5 +1,13 @@
 # Motion Story 3D
 
+## Ứng dụng Windows
+
+[**Tải Motion Studio AI 1.0.0 cho Windows x64 (.exe, 79,7 MiB)**](https://github.com/Bi2305200/motion-story-3d/releases/download/desktop-v1.0.0/MotionStudioAI.exe) · [Hướng dẫn cài đặt và mã SHA-256](https://github.com/Bi2305200/motion-story-3d/releases/tag/desktop-v1.0.0)
+
+Ứng dụng mở độc lập với Codex, kèm ba phim mẫu. Bạn có thể nhập kịch bản, chọn giọng Việt, sửa từng cảnh và xuất MP4 dọc hoặc ngang. Trên máy mới, xem yêu cầu trong trang phát hành trước khi cài bộ dựng V3. Bản Windows này chưa có chữ ký số.
+
+## Skill cho Codex
+
 Skill cho Codex trên Windows để dựng phim ngắn có lời Việt từ kịch bản TXT hoặc JSON. Skill dùng VieNeu-TTS để đọc lời, Three.js và Canvas để dựng cảnh, FFmpeg để xuất MP4 ngang hoặc dọc.
 
 [**Tải skill V3.0.0**](https://github.com/Bi2305200/motion-story-3d/releases/download/v3.0.0/motion-story-3d-v3.zip) · [Xem SKILL.md](skills/motion-story-3d/SKILL.md) · [Hướng dẫn dựng phim](skills/motion-story-3d/references/production.md)
